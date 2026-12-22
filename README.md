@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon-1024.png" alt="CMAV_Abacus_Icon" width="150">
+  <img src="images/CMAV-Abacus-Icon.png" alt="CMAV_Abacus_Icon" width="150">
 </p>
 
 <p align="center">
