@@ -71,6 +71,8 @@ Click on Reset and play again until you get the notion of decimal numeric positi
 ## Technologies Used  
 
 ![HTML](https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat&logo=html5&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-%231572B6.svg?&style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?&style=flat&logo=javascript&logoColor=black) ![Affinity Designer](https://img.shields.io/badge/Affinity_Designer-%23FF5722.svg?&style=flat&logo=affinity-designer)
+![Static Badge](https://img.shields.io/badge/Visual%20Studio%20Code-green?style=flat)
+
 
 ---
 ## Target Audience
