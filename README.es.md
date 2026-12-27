@@ -17,7 +17,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?&style=flat&logo=javascript&logoColor=black)
 
 
-[![Probar en línea](https://img.shields.io/badge/Ver%20en%20l%C3%ADnea-Haz%20clic%20aqu%C3%AD-brightgreen?style=flat)](https://carroyav02.github.io/CMAV%20Abacus/)
+[![Probar en línea](https://img.shields.io/badge/Ver%20en%20l%C3%ADnea-Haz%20clic%20aqu%C3%AD-brightgreen?style=flat)](https://carroyav02.github.io/CMAV-Abacus-Decimal-System/index-es.html)
 
 ## Capturas de pantalla ##
 
