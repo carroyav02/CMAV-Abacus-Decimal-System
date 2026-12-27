@@ -90,6 +90,6 @@ If you like **Abacus Web App**, ⭐ **star this repository** and help improve th
 ---
 
 ## License  GPL
-[![Licence](https://img.shields.io/github/license/Ileriayo/markdown-badges?style=for-the-badge)](./LICENSE) 
+[![Licence](https://img.shields.io/github/license/Ileriayo/markdown-badges?style=flat)](./LICENSE) 
 
 ---
