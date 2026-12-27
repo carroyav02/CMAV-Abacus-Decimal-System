@@ -9,7 +9,7 @@
   <a href="README.pl.md"> <img src="https://flagcdn.com/h20/pl.png" alt="Po Polsku" width="20"> Polski </a> |
 </p>
 
-## MP CMAV ABACUS  | WebAPP
+## CMAV ABACUS  | WebAPP
 #### Author: Carlos M. Arroyave V.
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat&logo=html5&logoColor=white)
@@ -17,7 +17,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?&style=flat&logo=javascript&logoColor=black)
 
 
-[![Test Online](https://img.shields.io/badge/View%20Online-Click%20Here-brightgreen?style=for-the-badge)](https://carroyav02.github.io/MP CMAV Abacus/)
+[![Test Online](https://img.shields.io/badge/View%20Online-Click%20Here-brightgreen?style=for-the-badge)](https://carroyav02.github.io/)
 
 ## Screenshots
 
