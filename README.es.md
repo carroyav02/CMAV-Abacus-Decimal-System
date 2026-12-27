@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/CMAV-Aba-Digi-Deci-Icon.svg" alt="CMAV-Ábaco-Digital-Decimal" width="150">
+  <img src="images/CMAV-Aba-Digi-Deci-icon.svg" alt="CMAV-Ábaco-Digital-Decimal" width="150">
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 ## Capturas de pantalla ##
 
 
-** CMAV ABACUS | WebAPP** es una aplicación web **interactiva** que simula un **ábaco**, la **antigua herramienta de conteo** usada en **matemáticas**. Esta versión digital permite a los usuarios aprender, practicar y comprender las **operaciones aritméticas básicas en base diez**, como la **suma**, la **resta**, la **multiplicación** y la **división**, utilizando una **interfaz de ábaco**. La ventaja de este ábaco es que puede modificarse para usarse en distintos sistemas de numeración, como el binario, el ternario, el octal y el hexadecimal.
+** ÁBACO CMAV | WebAPP** es una aplicación web **interactiva** que simula un **ábaco**, la **antigua herramienta de conteo** usada en **matemáticas**. Esta versión digital permite a los usuarios aprender, practicar y comprender las **operaciones aritméticas básicas en base diez**, como la **suma**, la **resta**, la **multiplicación** y la **división**, utilizando una **interfaz de ábaco**. La ventaja de este ábaco es que puede modificarse para usarse en distintos sistemas de numeración, como el binario, el ternario, el octal y el hexadecimal.
 
 🔎 **¿Qué es un ábaco CMAV?**  
 El **ábaco CMAV** es una variante de las herramientas de **cálculo** más antiguas que se conocen, utilizadas en la **antigua China, Roma y Japón**. Es una aplicación web educativa diseñada para ayudar a los usuarios a **comprender visualmente los sistemas de numeración posicional**. Permite crear y manipular números mediante canastas interactivas que representan las unidades, decenas, centenas y más, lo que facilita realizar sumas y restas.  
