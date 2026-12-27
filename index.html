@@ -36,26 +36,6 @@
         margin-bottom: 20px;
       }
 
-      /* Responsive layout */
-    @media (max-width: 800px) {
-        .flex-container {
-            flex-direction: column;
-            align-items: center;
-        }
-        
-        .button {
-            font-size: 20px;
-            padding: 8px 16px;
-        }
-        
-        h1 {
-            font-size: 24px !important;
-        }
-        
-        h2 {
-            font-size: 18px !important;
-        }
-    }
 
       .V-container, .B-container, .G-container {
         display: flex;
@@ -114,19 +94,6 @@
         color: #e30b0b;
       }
       
-      @media (max-width: 800px) {
-        #counterR, #counterV, #counterB, #counterG {
-            width: 180px;
-            height: 80px;
-            font-size: 42px;
-        }
-        
-        .basket {
-            width: 150px;
-            height: 150px;
-            padding: 15px;
-        }
-      }
       
         #R, #counterR {
         border: 2px solid #e30b0b;
@@ -172,13 +139,6 @@
         font-size: 24px;
       }
       
-      @media (max-width: 800px) {
-        #orden0, #orden1, #orden2, #orden3, #unos, #decenas, #centenas, #miles {
-            width: 180px;
-            height: 40px;
-            font-size: 18px;
-        }
-      }
       
       #orden0, #unos{color:green}
       #orden1, #decenas{color:blue}
@@ -326,6 +286,102 @@
         }
       }
       
+      #feedback {
+        min-height: 1.5em;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        color: #b00020;
+      }
+
+      /* ===== Responsive layout: small and medium screens =====
+         The three baskets always stay side by side. The number generator
+         goes above them, and each ball sits below its own basket. */
+      @media (max-width: 1200px) {
+        .abacus {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 250px));
+          justify-content: center;
+          align-items: start;
+          gap: 16px clamp(8px, 2vw, 20px);
+        }
+
+        .abacus .Gen-container {
+          grid-area: auto / 1 / auto / -1;
+        }
+
+        .V-container, .B-container, .G-container {
+          row-gap: clamp(8px, 2vw, 20px);
+        }
+
+        .abacus .orden, .abacus .basket, .abacus .counter, .abacus .value {
+          box-sizing: border-box;
+          width: 100% !important;
+        }
+
+        .abacus .orden, .abacus .value {
+          height: clamp(36px, 7vw, 50px) !important;
+          font-size: clamp(13px, 3.4vw, 24px) !important;
+          white-space: nowrap;
+        }
+
+        .abacus .counter {
+          height: clamp(56px, 12vw, 100px) !important;
+          font-size: clamp(32px, 7vw, 56px) !important;
+        }
+
+        .abacus .basket {
+          height: auto;
+          aspect-ratio: 1;
+          padding: clamp(4px, 1.5vw, 20px);
+          gap: clamp(3px, 0.6vw, 5px);
+          align-content: center;
+        }
+
+        /* Balls scale with the basket so that 9 always fit */
+        .basket > div {
+          height: auto;
+          aspect-ratio: 1;
+        }
+        .basket > .green  { width: 20%; max-width: 30px; }
+        .basket > .blue   { width: 24%; max-width: 40px; }
+        .basket > .violet { width: 27%; max-width: 45px; }
+
+        #balls {
+          grid-column: 1 / -1;
+          display: grid;
+          grid-template-columns: subgrid;
+          grid-template-rows: auto auto;
+          justify-items: center;
+          row-gap: 8px;
+          touch-action: auto; /* the page can still scroll from this row */
+        }
+        /* Same order as the baskets: hundreds, tens, units */
+        #balls > :nth-child(-n+2) { grid-column: 3; }
+        #balls > :nth-child(n+3):nth-child(-n+4) { grid-column: 2; }
+        #balls > :nth-child(n+5) { grid-column: 1; }
+        #balls > :nth-child(odd) { grid-row: 1; align-self: center; }
+        #balls > :nth-child(even) { grid-row: 2; }
+      }
+
+      @media (max-width: 800px) {
+        body {
+          margin: 0;
+          padding: 16px;
+        }
+
+        h1 { font-size: 24px; }
+        h2 { font-size: 18px; }
+
+        .flex-container { column-gap: 8px; }
+
+        .button {
+          font-size: 18px;
+          padding: 8px 16px;
+          margin: 4px;
+        }
+      }
+
   </style>
 
   <audio id="start" src="audio/CMAV_Digital_Abacus_Overview.mp3"></audio>
@@ -333,11 +389,11 @@
 </head>
 
 <body>
-  <h1 style="text-align: center;">DIGITAL ABCUS CMAV<sup style="font-size: 14px;">TM</sup></h1>
+  <h1 style="text-align: center;">DIGITAL ABACUS CMAV<sup style="font-size: 14px;">TM</sup></h1>
   <h2 style="text-align: center;">CREATE DECIMALS WITH 3 DIGITS</h2>
   
   <div class="touch-instructions">
-    📱 <strong>Tactil node:</strong> Tap a colored ball and then tap the basket where you want to place it.
+    📱 <strong>Touch mode:</strong> Tap a colored ball and then tap the basket where you want to place it.
   </div>
   
     <!-- Button container -->
@@ -347,7 +403,7 @@
     </div> 
 
     <!-- Order/Box/Counter/Value container -->
-    <div class="flex-container">
+    <div class="flex-container abacus">
 
       <div class="Gen-container">
         <button class="button" onclick="generateNumber()" type="button">Generate a number</button>
@@ -384,6 +440,9 @@
         <div style="color:#f39547;text-align: center;">Hundreds</div>
       </div>
   </div>
+
+  <!-- Message shown when a ball would go past 999 -->
+  <div id="feedback" role="status"></div>
 
                       <!-- Quiz -->
   <div>
@@ -438,7 +497,6 @@
       const ballBlue = document.createElement("div");
       ballBlue.classList.add("blue");
       document.getElementById("B").appendChild(ballBlue);
-      addTouchToBasketBall(ballBlue);
     }
 
     // Rule: 10 blue balls = 1 violet ball (carry 1 to the violet basket)
@@ -451,20 +509,6 @@
       const ballViolet = document.createElement("div");
       ballViolet.classList.add("violet");
       document.getElementById("V").appendChild(ballViolet);
-      addTouchToBasketBall(ballViolet);
-    }
-
-    // Rule: 10 violet balls = 1 red ball (carry 1 to the red basket)
-    if (violetCount === 10) {
-      document.getElementById("V").innerHTML = '';
-      violetCount = 0;
-      updateCounter("V", violetCount);
-      redCount++;
-      updateCounter("R", redCount);
-      const ballRed = document.createElement("div");
-      ballRed.classList.add("red");
-      document.getElementById("R").appendChild(ballRed);
-      addTouchToBasketBall(ballRed);
     }
   }
 
@@ -485,6 +529,19 @@
 
   // Unified function to add ball to basket (works for both drag and touch)
   function addBallToBasket(draggedElement, targetBasket) {
+    // Each basket only takes balls of its own color
+    const accepted = { G: "green", B: "blue", V: "violet" }[targetBasket.id];
+    if (!draggedElement || draggedElement.id !== accepted) return;
+
+    // 3 digits can only show up to 999, so refuse a ball that would go past it
+    const feedback = document.getElementById("feedback");
+    const ballValue = { G: 1, B: 10, V: 100 }[targetBasket.id];
+    if (violetCount * 100 + blueCount * 10 + greenCount + ballValue > 999) {
+      feedback.textContent = "No more balls fit: you only have 3 digits";
+      return;
+    }
+    feedback.textContent = "";
+
     // Dragging green balls to basket G
     if (targetBasket.id === "G" && (draggedElement.classList.contains("green") || draggedElement.id === "green")) {
       greenCount++;
@@ -494,9 +551,6 @@
       ballGreen1.classList.add("green");
       ballGreen1.id = "green_" + Date.now();
       targetBasket.appendChild(ballGreen1);
-      ballGreen1.draggable = true;
-      ballGreen1.ondragstart = drag;
-      addTouchToBasketBall(ballGreen1);
 
       if (draggedElement.id === "green") {
         draggedElement.style.visibility = 'visible';
@@ -513,9 +567,6 @@
       ballBlue1.classList.add("blue");
       ballBlue1.id = "blue_" + Date.now();
       targetBasket.appendChild(ballBlue1);
-      ballBlue1.draggable = true;
-      ballBlue1.ondragstart = drag;
-      addTouchToBasketBall(ballBlue1);
 
       if (draggedElement.id === "blue") {
         draggedElement.style.visibility = 'visible';
@@ -532,30 +583,8 @@
       ballViolet1.classList.add("violet");
       ballViolet1.id = "violet_" + Date.now();
       targetBasket.appendChild(ballViolet1);
-      ballViolet1.draggable = true;
-      ballViolet1.ondragstart = drag;
-      addTouchToBasketBall(ballViolet1);
 
       if (draggedElement.id === "violet") {
-        draggedElement.style.visibility = 'visible';
-      }
-      checkBinaryRules();
-    }
-    
-    // Dragging red balls to basket R
-    if (targetBasket.id === "R" && (draggedElement.classList.contains("red") || draggedElement.id === "red")) {
-      redCount++;
-      updateCounter("R", redCount);
-
-      const ballRed1 = document.createElement("div");
-      ballRed1.classList.add("red");
-      ballRed1.id = "red_" + Date.now();
-      targetBasket.appendChild(ballRed1);
-      ballRed1.draggable = true;
-      ballRed1.ondragstart = drag;
-      addTouchToBasketBall(ballRed1);
-
-      if (draggedElement.id === "red") {
         draggedElement.style.visibility = 'visible';
       }
       checkBinaryRules();
@@ -645,20 +674,6 @@
 
   // Add touch/click support to balls in the side panel
   function addTouchToBall(ball) {
-    ball.addEventListener('click', function(e) {
-      e.stopPropagation();
-      selectBall(this);
-    });
-    
-    ball.addEventListener('touchstart', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      selectBall(this);
-    });
-  }
-
-  // Add touch/click support to balls inside baskets
-  function addTouchToBasketBall(ball) {
     ball.addEventListener('click', function(e) {
       e.stopPropagation();
       selectBall(this);
