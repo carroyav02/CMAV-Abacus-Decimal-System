@@ -22,9 +22,9 @@
 ## Screenshots
 
 
-**MP CMAV ABCUS |WebAPP** is an **interactive** web application that simulates an **abacus**, the **ancient counting tool** used in **mathematics**. This digital version allows users to learn, practice, and understand **basic base ten arithmetic operations** such as **addition**, **subtraction**, **multiplication**, and **division** using an **abacus interface**. The advantage of this abacus is that it can be modified to be used in different numerical base systems, such binary, ternary, octal, and hexadecimal. 
+**CMAV<sup>TM</sup> ABCUS |WebAPP** is an **interactive** web application that simulates an **abacus**, the **ancient counting tool** used in **mathematics**. This digital version allows users to learn, practice, and understand **basic base ten arithmetic operations** such as **addition**, **subtraction**, **multiplication**, and **division** using an **abacus interface**. The advantage of this abacus is that it can be modified to be used in different numerical base systems, such binary, ternary, octal, and hexadecimal. 
 
-🔎 **What is a MP CMAV Abacus?**  
+🔎 **What is a CMAV Abacus?**  
 The **CMAV abacus** is a variation of the earliest known tools for **calculations**, used in **ancient China, Rome, and Japan**. It is an educational web app designed to help users **understand visuallly numeric positional systems**. It allows users to create and manipulate numbers using interactive baskets that represent units, tens, hundreds, and more, making it easy to perform addition and subtraction.  
 
 ---
