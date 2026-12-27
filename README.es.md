@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/CMAV-Aba-Digi-Deci-icon.svg" alt="CMAV-Ábaco-Digital-Decimal" width="150">
+  <img src="images/CMAV-Aba-Digi-Deci-Icon.svg" alt="CMAV-Ábaco-Digital-Decimal" width="150">
 </p>
 
 <p align="center">
