@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/icon-1024.png" alt="CMAV_Abacus_Icon" width="150">
+  <img src="images/CMAV-Dzie-Licz-Cyf-Icon.svg" alt="CMAV_Abakus_Icon" width="150">
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="README.pl.md"> <img src="https://flagcdn.com/h20/pl.png" alt="Po Polsku" width="20"> Polski </a> |
 </p>
 
-## MP CMAV ABACUS  | WebAPP
+## CMAV ABAKUS  | WebAPP
 #### Autor: Carlos M. Arroyave V.
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?&style=flat&logo=html5&logoColor=white)
@@ -17,14 +17,14 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?&style=flat&logo=javascript&logoColor=black)
 
 
-[![Wypróbuj online](https://img.shields.io/badge/Zobacz%20online-Kliknij%20tutaj-brightgreen?style=for-the-badge)](https://carroyav02.github.io/MP%20CMAV%20Abacus/)
+[![Wypróbuj online](https://img.shields.io/badge/Zobacz%20online-Kliknij%20tutaj-brightgreen?style=flat)](https://carroyav02.github.io/CMAV-Abacus-Decimal-System/index-pl.html/)
 
 ## Zrzuty ekranu
 
 
-**MP CMAV ABACUS | WebAPP** to **interaktywna** aplikacja internetowa symulująca **liczydło** (abakus) – **starożytne narzędzie do liczenia** używane w **matematyce**. Ta cyfrowa wersja pozwala uczyć się, ćwiczyć i rozumieć **podstawowe działania arytmetyczne w systemie dziesiętnym**, takie jak **dodawanie**, **odejmowanie**, **mnożenie** i **dzielenie**, za pomocą **interfejsu liczydła**. Zaletą tego liczydła jest to, że można je dostosować do różnych systemów liczbowych, takich jak dwójkowy, trójkowy, ósemkowy i szesnastkowy.
+**CMAV ABAKUS | WebAPP** to **interaktywna** aplikacja internetowa symulująca **liczydło** (abakus) – **starożytne narzędzie do liczenia** używane w **matematyce**. Ta cyfrowa wersja pozwala uczyć się, ćwiczyć i rozumieć **podstawowe działania arytmetyczne w systemie dziesiętnym**, takie jak **dodawanie**, **odejmowanie**, **mnożenie** i **dzielenie**, za pomocą **interfejsu liczydła**. Zaletą tego liczydła jest to, że można je dostosować do różnych systemów liczbowych, takich jak dwójkowy, trójkowy, ósemkowy i szesnastkowy.
 
-🔎 **Czym jest liczydło MP CMAV?**  
+🔎 **Czym jest liczydło CMAV?**  
 **Liczydło CMAV** to odmiana jednego z najstarszych znanych narzędzi do **obliczeń**, używanych w **starożytnych Chinach, Rzymie i Japonii**. Jest to edukacyjna aplikacja internetowa, która pomaga **wizualnie zrozumieć pozycyjne systemy liczbowe**. Pozwala tworzyć liczby i nimi manipulować za pomocą interaktywnych koszyków reprezentujących jedności, dziesiątki, setki i kolejne rzędy, co ułatwia dodawanie i odejmowanie.  
 
 ---
@@ -88,6 +88,6 @@ Jeśli podoba Ci się **aplikacja liczydła**, ⭐ **daj gwiazdkę temu repozyto
 ---
 
 ## Licencja  GPL
-[![Licencja](https://img.shields.io/badge/Licencja-GPL-blue?style=for-the-badge)](https://www.gnu.org/licenses/#GPL) 
+[![Licencja](https://img.shields.io/badge/Licencja-GPL-blue?style=flat)](https://www.gnu.org/licenses/#GPL) 
 
 ---
