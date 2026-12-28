@@ -33,7 +33,7 @@ The **CMAV abacus** is a variation of the earliest known tools for **calculation
 
 1. **Interactive Dashboard** 
 - Visual Baskets: Users are presented with colorful baskets for units, tens, hundreds, etc., allowing them to visually construct numbers by dragging and dropping.
-- Dynamic Number Creation: Users can build numbers by selecting and dragging visual representations of digits (e.g., blocks for units, rods for tens).
+- Dynamic Number Creation: Users can build numbers by selecting and dragging visual representations of digits (for example, green beads for the units, blue beads for the tens, and orange beads for the hundreds).
 2. **Dual Addition and Subtraction**
 - Simple Interface: A clear area for inputting numbers through the baskets, allowing users to perform both addition and subtraction operations seamlessly.
 - Instant Feedback: The app provides real-time visual feedback, showing how numbers combine or reduce as users drag items between baskets.    
