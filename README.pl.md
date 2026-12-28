@@ -33,7 +33,7 @@
 
 1. **Interaktywny panel** 
 - Wizualne koszyki: użytkownik widzi kolorowe koszyki dla jedności, dziesiątek, setek itd., dzięki którym może budować liczby metodą „przeciągnij i upuść”.
-- Dynamiczne tworzenie liczb: użytkownik buduje liczby, wybierając i przeciągając wizualne reprezentacje cyfr (np. klocki dla jedności, pręciki dla dziesiątek).
+- Dynamiczne tworzenie liczb: użytkownik buduje liczby, wybierając i przeciągając wizualne reprezentacje cyfr (na przykład zielone koraliki dla jedności, niebieskie koraliki dla dziesiątek oraz pomarańczowe koraliki dla setek).
 2. **Dodawanie i odejmowanie**
 - Prosty interfejs: przejrzysty obszar do wprowadzania liczb za pomocą koszyków, umożliwiający płynne dodawanie i odejmowanie.
 - Natychmiastowa informacja zwrotna: aplikacja na bieżąco pokazuje, jak liczby łączą się lub zmniejszają, gdy użytkownik przenosi elementy między koszykami.    
