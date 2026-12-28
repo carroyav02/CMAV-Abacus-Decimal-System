@@ -33,7 +33,7 @@ El **ábaco CMAV** es una variante de las herramientas de **cálculo** más anti
 
 1. **Panel interactivo** 
 - Canastas visuales: los usuarios ven canastas de colores para las unidades, decenas, centenas, etc., que les permiten construir números visualmente arrastrando y soltando.
-- Creación dinámica de números: los usuarios pueden formar números seleccionando y arrastrando representaciones visuales de los dígitos (por ejemplo, bloques para las unidades y barras para las decenas).
+- Creación dinámica de números: los usuarios pueden formar números seleccionando y arrastrando representaciones visuales de los dígitos (por ejemplo, cuentas verdes para las unidades, cuentas azules para las decenas y cuentas naranjadas para las centenas).
 2. **Suma y resta**
 - Interfaz sencilla: un área clara para ingresar números mediante las canastas, que permite realizar tanto sumas como restas sin complicaciones.
 - Retroalimentación inmediata: la aplicación muestra en tiempo real cómo los números se combinan o se reducen a medida que los usuarios arrastran elementos entre las canastas.    
